@@ -3,6 +3,11 @@
 로컬에서 실행하는 포모도로 타이머 + 업무 기록 웹앱입니다.  
 브라우저에서 현재 업무를 입력하고, 시간 슬롯(00~23시) 단위로 하루 기록을 남길 수 있습니다.
 
+## 스크린샷
+
+<img width="1198" height="758" alt="Screenshot 2026-02-25 at 11 39 07 PM" src="https://github.com/user-attachments/assets/6ea9003d-c1f0-4a3e-aa52-21c23918d565" />
+
+
 ## 주요 기능
 
 - 포모도로 타이머
